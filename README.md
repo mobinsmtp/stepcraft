@@ -1,2 +1,2 @@
-# stepcraft
-StepCraft - Workflow, Video &amp; Tutorial Recorder
+# TutorSnap
+TutorSnap - Workflow, Video &amp; Tutorial Recorder
