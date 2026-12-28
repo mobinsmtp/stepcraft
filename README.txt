@@ -1,7 +1,7 @@
 ========================================================================
 TutorSnap & TutorSnap Pro — Workflow, Video & Tutorial Recorder
 ========================================================================
-Version: 1.0.0
+Version: 1.0.1
 Browser: Google Chrome / Chromium (Manifest V3)
 Chrome Web Store (Free): https://chromewebstore.google.com/detail/gnfhfcoeaegbkpnkkkhbpcljeibcfcli
 Website: https://mendozibad.github.io/tutorsnap/
@@ -110,7 +110,7 @@ Website: https://mendozibad.github.io/tutorsnap/
 
 CHANGELOG
 ---------
-= 1.0.0 =
+= 1.0.1 =
 * Initial release of TutorSnap Free and TutorSnap Pro.
 * Added Area Selection (Free, 16:9, 9:16, 1:1) with non-captured guide frame.
 * Added Tab + Mic Video Recorder, Pure-JS GIF Encoder, and YouTube Chapters.
